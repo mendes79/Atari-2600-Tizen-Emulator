@@ -21,8 +21,9 @@ Play **Atari 2600** games on your **Samsung Smart TV**. A self-contained web app
 
 ## ▶️ Demo
 
-<!-- TODO: cole aqui o link do vídeo de demonstração no YouTube. Ex.: [Watch the 60s demo](https://youtu.be/SEU_VIDEO) -->
-_Demo video coming soon._
+[![Watch the Atari 2600 emulator running on a Samsung Smart TV](https://img.youtube.com/vi/Ia8hbKUEFqA/hqdefault.jpg)](https://www.youtube.com/watch?v=Ia8hbKUEFqA)
+
+Atari 2600 games running at full speed on a Samsung Smart TV, launched from the lilauncher home screen.
 
 ## Why this exists
 
